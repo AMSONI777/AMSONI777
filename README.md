@@ -5,7 +5,7 @@ Cybersecurity graduate researcher at the University of Central Oklahoma, working
 **Currently:**
 - 🔒 Researching vulnerabilities in IaC security as part of my thesis.
 - 📜 CompTIA Security+ certified, working through CompTIA CySA+ and AWS certifications.
-- 🧠 Building well-rounded Machine Learning skills through Coursera coursework.
+- 🧠 Building well-rounded AI/Machine Learning skills.
 - 🤝 Member of the UCO Cybersecurity Club; attended SecCon 2026 and the Information Warfare Summit 2026.
 
 **Featured projects:**
